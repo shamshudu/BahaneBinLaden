@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ajinkya Rahane Contract Watch</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@400;500;600&display=swap');
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Barlow', sans-serif;
+      min-height: 100vh;
+      background: #1d0140;
+      color: #e8e8e8;
+      display: flex;
+      justify-content: center;
+      padding: 2rem 1rem 3rem;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(160deg, #1d0140 0%, #3a0ca3 40%, #240046 100%);
+      z-index: 0;
+    }
+
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url('https://upload.wikimedia.org/wikipedia/en/thumb/4/4c/Kolkata_Knight_Riders_Logo.png/512px-Kolkata_Knight_Riders_Logo.png');
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 70%;
+      opacity: 0.10;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .outer {
+      text-align: center;
+      max-width: 860px;
+      width: 100%;
+      position: relative;
+      z-index: 1;
+      background: rgba(30, 0, 60, 0.6);
+      padding: 22px;
+      border-radius: 16px;
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 215, 0, 0.15);
+    }
+
+    .top-logo {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .top-logo img {
+      width: 160px;
+      max-width: 45vw;
+      border-radius: 12px;
+      box-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
+    }
+
+    h1 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(2rem, 6vw, 4rem);
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: 2px;
+      margin-bottom: 1rem;
+      text-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      color: #d8c3ff;
+      margin-bottom: 2rem;
+    }
+
+    .timer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 2rem;
+    }
+
+    .timer-box {
+      background: rgba(60, 0, 100, 0.6);
+      border: 1px solid rgba(255, 215, 0, 0.25);
+      border-radius: 14px;
+      padding: 1rem;
+      min-width: 100px;
+      backdrop-filter: blur(12px);
+    }
+
+    .timer-val {
+      font-size: 2.5rem;
+      font-weight: 800;
+    }
+
+    .timer-label {
+      font-size: 12px;
+      color: #caa9ff;
+    }
+
+    .cost-val {
+      font-size: clamp(2.5rem, 7vw, 4.5rem);
+      font-weight: 900;
+      color: #ffd700;
+      margin-bottom: 0.5rem;
+      text-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
+    }
+
+    .per-sec {
+      font-size: 14px;
+      color: #d8c3ff;
+      margin-bottom: 0.5rem;
+    }
+
+    .desc {
+      font-size: 0.95rem;
+      color: #d8c3ff;
+      margin-top: 1rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .image-section {
+      margin-top: 2rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .image-section img {
+      width: 100%;
+      max-width: 600px;
+      border-radius: 12px;
+      border: 2px solid rgba(255, 215, 0, 0.3);
+      box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+    }
+
+    .footer {
+      font-size: 12px;
+      color: #b090d0;
+      margin-top: 1.5rem;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="outer">
+
+    <div class="top-logo">
+      <img src="https://i.pinimg.com/736x/c8/e9/e6/c8e9e65d1d2f9d2472dd64a875c5c238.jpg">
+    </div>
+
+    <h1>Ajinkya Rahane Contract Watch</h1>
+
+    <div class="subtitle">
+      Counting how much Rahane is costing us… one painful second at a time — a masterclass in stealing a T20 paycheck 💸
+    </div>
+
+    <div class="timer-grid">
+      <div class="timer-box"><div id="yrs" class="timer-val">0</div><div class="timer-label">Years</div></div>
+      <div class="timer-box"><div id="mos" class="timer-val">0</div><div class="timer-label">Months</div></div>
+      <div class="timer-box"><div id="dys" class="timer-val">0</div><div class="timer-label">Days</div></div>
+      <div class="timer-box"><div id="hrs" class="timer-val">0</div><div class="timer-label">Hours</div></div>
+      <div class="timer-box"><div id="mns" class="timer-val">0</div><div class="timer-label">Minutes</div></div>
+      <div class="timer-box"><div id="scs" class="timer-val">0</div><div class="timer-label">Seconds</div></div>
+    </div>
+
+    <div id="cost" class="cost-val">₹0</div>
+    <div id="per-sec" class="per-sec"></div>
+
+    <!-- UPDATED BRUTAL PARAGRAPH -->
+    <div class="desc">
+      Not only is Ajinkya Rahane struggling in modern T20 cricket, but apparently everyone else is at fault too. Fans are “jealous,” teammates get blamed, and accountability is nowhere to be found. For Kolkata Knight Riders, this has turned into a live experiment in excuses over performance — while the strike rate stalls and the money keeps burning. Watch the damage in real time below.
+    </div>
+
+    <div class="image-section">
+      <img src="https://pbs.twimg.com/media/HFPM7PxagAA0jN2?format=jpg&name=medium">
+    </div>
+
+    <div class="footer">KKR fan dashboard 💜</div>
+
+  </div>
+
+  <script>
+    const contractStart = new Date('2026-03-22T00:00:00');
+    const contractEnd   = new Date('2027-05-31T23:59:59');
+    const totalContract = 30000000;
+
+    const totalDuration = contractEnd - contractStart;
+    const perSecond = totalContract / (totalDuration / 1000);
+
+    function formatINR(val) {
+      return '₹' + Math.round(val).toLocaleString('en-IN');
+    }
+
+    function tick() {
+      const now = new Date();
+      let diff = contractEnd - now;
+
+      document.getElementById('yrs').textContent = Math.floor(diff / (86400000 * 365));
+      document.getElementById('mos').textContent = Math.floor(diff / (86400000 * 30)) % 12;
+      document.getElementById('dys').textContent = Math.floor(diff / 86400000) % 30;
+      document.getElementById('hrs').textContent = Math.floor(diff / 3600000) % 24;
+      document.getElementById('mns').textContent = Math.floor(diff / 60000) % 60;
+      document.getElementById('scs').textContent = Math.floor(diff / 1000) % 60;
+
+      const elapsed = Math.max(now - contractStart, 0);
+      const fraction = Math.min(elapsed / totalDuration, 1);
+
+      document.getElementById('cost').textContent = formatINR(totalContract * fraction);
+      document.getElementById('per-sec').textContent = '₹' + perSecond.toFixed(4) + ' / sec';
+    }
+
+    tick();
+    setInterval(tick, 1000);
+  </script>
+
+</body>
+</html>
